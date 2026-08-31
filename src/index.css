@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "./App.css";
+
+:root {
+    font-family: 'Nunito', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    font-family: inherit;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg-canvas, #ffffff);
+    color: var(--color-text-main, #1F2937);
+}

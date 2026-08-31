@@ -1,0 +1,93 @@
+/* =========================================================
+   GLOBAL COLOR SYSTEM & THEME CONFIGURATION
+   Unified Mother App 2.0 Design Tokens
+   ========================================================= */
+
+:root {
+  /* --- Primary & Brand Accents --- */
+  --color-primary: #D61256;
+  --color-primary-hover: #C2185B;
+  --color-primary-dark: #A81165;
+  --color-primary-purple: #7B1FA2;
+  --color-primary-pink: #EC4899;
+
+  /* --- Secondary & Brand Accent Colors --- */
+  --color-accent-orange: #E04D43;
+  --color-accent-amber: #FF9800;
+  --color-accent-gold: #F97316;
+
+  /* --- Deep Navy Blue Theme Colors --- */
+  --color-navy-footer: #071633;
+  --color-navy-header: #060F2B;
+  --color-navy-sidebar: #071330;
+  --color-navy-hero: #0B1B3D;
+
+  /* --- Heading & Typography Colors --- */
+  --color-text-heading: #211860;
+  --color-text-navy: #1A237E;
+  --color-text-indigo: #1E1B4B;
+
+  /* --- Admin Active State Highlights --- */
+  --color-admin-active: #2E2882;
+
+  /* --- Light Mode Canvas & Section Backgrounds --- */
+  --color-bg-canvas: #F4F6F9;
+  --color-bg-card: #FFFFFF;
+  --color-bg-purple-light: #EEE8FC;
+  --color-bg-purple-via: #F5EFFE;
+  --color-bg-pink-light: #FFF0F6;
+
+  /* --- Base Light Mode Border & Neutral Text --- */
+  --color-text-main: #1F2937;
+  --color-text-muted: #6B7280;
+  --color-border-main: #E5E7EB;
+
+  /* --- Compatibility Aliases --- */
+  --header-color: #D61256;
+  --primary-color: #D61256;
+  --navy-dark: #071633;
+  --deep-blue: #211860;
+}
+
+/* =========================================================
+   DARK MODE OVERRIDES ([data-theme="dark"] & .dark)
+   ========================================================= */
+
+[data-theme="dark"],
+.dark {
+  /* Dark Mode Canvas & Card Surfaces */
+  --color-bg-canvas: #080E1E;
+  --color-bg-card: #0F172A;
+  --color-bg-purple-light: #181534;
+  --color-bg-purple-via: #1F1942;
+  --color-bg-pink-light: #241328;
+
+  /* Dark Mode Typography & Borders */
+  --color-text-main: #F9FAFB;
+  --color-text-muted: #9CA3AF;
+  --color-border-main: #1E293B;
+
+  --color-text-heading: #E0E7FF;
+  --color-text-navy: #C7D2FE;
+  --color-text-indigo: #DDD6FE;
+}
+
+/* =========================================================
+   UTILITY HELPER CLASSES FOR GLOBAL USE
+   ========================================================= */
+
+.bg-brand-primary {
+  background-color: var(--color-primary);
+}
+
+.text-brand-primary {
+  color: var(--color-primary);
+}
+
+.bg-navy-dark {
+  background-color: var(--color-navy-footer);
+}
+
+.text-heading-dark {
+  color: var(--color-text-heading);
+}
