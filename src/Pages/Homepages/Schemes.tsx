@@ -64,9 +64,9 @@ const schemesData = [
 
 export default function Schemes() {
     return (
-        <section className="relative w-full  py-32 px-6 md:px-16 lg:px-28 xl:px-40 text-white select-none overflow-hidden font-sans">
+        <section className="relative w-full  lg:py-32 px-6 md:px-16 lg:px-28 xl:px-40 text-white select-none overflow-hidden font-sans">
 
-            <div className="absolute inset-0 w-full h-full">
+            <div className="absolute inset-0 w-full h-full lg:block hidden">
                 <img
                     className="w-full object-cover"
                     src={imageCollections.schemesbg}

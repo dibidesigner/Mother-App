@@ -33,9 +33,9 @@ const HandPointerIcon = () => (
 
 export default function Footer() {
     return (
-        <footer className="relative w-full bg-[#071633] text-white overflow-hidden select-none font-sans px-40 py-8">
-            <div className="relative z-10 py-10">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0">
+        <footer className="relative w-full bg-[#071633] text-white overflow-hidden flex flex-col items-center select-none font-sans px-4 md:px-16 lg:px-28 xl:px-40 lg:py-8">
+            <div className="relative z-10 py-10 w-full">
+                <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 justify-items-center">
                     <div className="flex flex-col justify-between pr-0 lg:pr-8">
                         <div>
                             <div className="flex items-start space-x-3.5">
@@ -150,7 +150,7 @@ export default function Footer() {
                 </div>
             </div>
 
-            <div className="relative z-10 border-t border-white/15">
+            <div className="relative z-10 border-t border-white/15 w-full">
                 <div className="w-full py-4 flex flex-col md:flex-row items-center justify-between text-xs text-white/85 space-y-3 md:space-y-0 font-medium">
                     <div>
                         © 2026 Women & Child Development Department, Government of Odisha, All Rights Reserved

@@ -110,11 +110,9 @@ export default function Applicationprocess() {
                 />
             </div>
 
-
-            {/* Content Container */}
             <div className="relative z-10 max-w-[1440px] mx-auto text-center">
 
-                {/* Header */}
+
                 <div className="mb-10">
                     <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-[#C2185B] via-[#D61256] to-[#6B21A8] bg-clip-text text-transparent">
                         Application Process
@@ -124,19 +122,16 @@ export default function Applicationprocess() {
                     </p>
                 </div>
 
-                {/* 6 Step Cards Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-4 items-stretch">
                     {steps.map((step) => (
                         <div
                             key={step.title}
-                            className="bg-white rounded-2xl p-5 shadow-xs hover:shadow-md transition-all duration-300 border border-gray-100/80 flex flex-col items-center text-center justify-between group hover:-translate-y-1 cursor-pointer min-h-[260px]"
+                            className="bg-white border-pink-400/30 border rounded-2xl p-5 py-12 gap-6 shadow-md  transition-all duration-300 border border-gray-100/80 flex flex-col items-center text-center justify-between group hover:-translate-y-1 cursor-pointer "
                         >
-                            {/* Icon Top */}
                             <div className="pt-2">
                                 <step.Icon />
                             </div>
 
-                            {/* Title & Description */}
                             <div className="my-auto py-3">
                                 <h3 className={`font-extrabold text-xs sm:text-[13px] tracking-tight uppercase leading-snug mb-2 ${step.titleColor}`}>
                                     {step.title}

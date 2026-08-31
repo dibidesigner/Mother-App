@@ -18,7 +18,6 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
 
     const navigate = useNavigate();
 
-    // Generate random 5-character captcha code
     const generateCaptcha = () => {
         const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
         let code = '';
@@ -38,7 +37,6 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
 
     const handleLogin = (e: React.FormEvent) => {
         e.preventDefault();
-        // Save auth token
         localStorage.setItem('authToken', 'user_logged_in_token');
         onClose();
         if (activeTab === 'department') {
@@ -48,13 +46,10 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
 
     return (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs select-none font-sans">
-            {/* Modal Overlay Click Handler */}
             <div className="absolute inset-0" onClick={onClose}></div>
 
-            {/* Modal Content Card */}
             <div className="relative z-10 bg-white rounded-3xl shadow-2xl max-w-3xl w-full overflow-hidden flex flex-col md:flex-row border border-white/20">
 
-                {/* Close Button */}
                 <button
                     onClick={onClose}
                     aria-label="Close Modal"
@@ -63,14 +58,13 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                     <X className="w-4 h-4" />
                 </button>
 
-                {/* Left Side: Artwork & Illustration */}
                 <div className="relative w-full md:w-5/12   flex flex-col items-center justify-end overflow-hidden shrink-0 min-h-[220px] md:min-h-[440px]">
                     <img src={imageCollections.tikimousi} className='w-full h-full' />
                 </div>
 
-                {/* Right Side: Login Form */}
+
                 <div className="w-full md:w-7/12 p-6 sm:p-8 flex flex-col justify-center">
-                    {/* Header */}
+
                     <div className="mb-5">
                         <h2 className="text-xl font-extrabold text-[#1E1B4B] leading-tight">
                             Login To
@@ -80,7 +74,6 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                         </h2>
                     </div>
 
-                    {/* Login Tabs */}
                     <div className="flex items-center space-x-6 border-b border-gray-200 mb-6 pb-1">
                         <button
                             type="button"
@@ -107,9 +100,7 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                         </button>
                     </div>
 
-                    {/* Form */}
                     <form onSubmit={handleLogin} className="space-y-3.5">
-                        {/* Username */}
                         <div>
                             <div className="relative">
                                 <User className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -124,7 +115,6 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                             </div>
                         </div>
 
-                        {/* Password */}
                         <div>
                             <div className="relative">
                                 <Lock className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -155,14 +145,10 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                             </div>
                         </div>
 
-                        {/* Captcha Section */}
                         <div className="flex items-center space-x-2 pt-1">
-                            {/* Captcha Box */}
                             <div className="bg-gray-100 border border-gray-200 rounded-xl px-3 py-2 font-mono text-xs font-bold tracking-widest text-gray-800 select-none shadow-inner shrink-0 min-w-[90px] text-center">
                                 {captchaCode}
                             </div>
-
-                            {/* Captcha Input */}
                             <div className="relative flex-1">
                                 <input
                                     type="text"
@@ -183,7 +169,6 @@ export default function LoginModal({ isOpen, onClose }: LoginModalProps) {
                             </div>
                         </div>
 
-                        {/* Submit Button */}
                         <button
                             type="submit"
                             className="w-full py-3 bg-gradient-to-r from-[#D61256] via-[#C2185B] to-[#9D174D] text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg hover:opacity-95 transition-all duration-200 flex items-center justify-center space-x-2 cursor-pointer mt-4 active:scale-95"

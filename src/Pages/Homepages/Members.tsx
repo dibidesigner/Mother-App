@@ -22,14 +22,14 @@ export default function Members() {
             <div className="absolute inset-0 w-full">
                 <img className="w-full h-full object-cover " src={imageCollections.membersbg} alt="membersbg" />
             </div>
-            <div className="w-full px-40 py-20">
+            <div className="w-full px-4 md:px-16 lg:px-28 xl:px-40 lg:py-20">
 
                 <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
 
 
                     {/* ================= LEFT SECTION ================= */}
                     <div className="flex flex-col justify-start pr-0 lg:pr-6 border-b lg:border-b-0 pb-8 lg:pb-0 border-pink-100">
-                        <div className="flex items-end justify-start gap-32 mb-8">
+                        <div className="flex lg:flex-row flex-col lg:items-end items-center justify-center lg:justify-start lg:gap-32 mb-8 gap-10">
 
                             <div className="flex flex-col items-center text-center">
                                 <div className="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full border-[5px] border-white shadow-lg overflow-hidden bg-pink-100 transition-transform duration-300 hover:scale-105">
@@ -100,7 +100,7 @@ export default function Members() {
                     <div className="hidden lg:block absolute top-12 bottom-12 left-1/2 w-[1px] bg-gradient-to-b from-pink-200/20 via-pink-300/40 to-pink-200/20 -translate-x-1/2"></div>
 
                     {/* ================= RIGHT SECTION ================= */}
-                    <div className="flex flex-col justify-start pl-0 lg:pl-6">
+                    <div className="flex flex-col justify-center pl-0 lg:pl-6">
                         <div className="flex items-center space-x-5 mb-8">
                             <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full border-[5px] border-white shadow-lg overflow-hidden bg-pink-100 shrink-0 transition-transform duration-300 hover:scale-105">
                                 <img
@@ -127,7 +127,7 @@ export default function Members() {
                         </div>
 
                         {/* Message from Secretary's Desk */}
-                        <div className="mt-4">
+                        <div>
                             <div className="flex items-center space-x-2.5 mb-2.5">
                                 <div className="w-10 h-10 rounded-full bg-white border border-pink-200 shadow-xs flex items-center justify-center shrink-0">
                                     <MessageIcon />
